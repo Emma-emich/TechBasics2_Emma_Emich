@@ -3,27 +3,31 @@ TechBasics II
 Week 1
 13.10.2026
 Introduction:
-Introduction to Arduino:
-def.: an open-source electronic prototyping platform based on easy-to-use hardware and software 
-Microcontroller: 
-low-cost, single chip, self-contained computer system
-invisible computers embedded inside drones, 3D printers, toys and wash machines 
-Raspberry Pi is closer to a real computer than a microcontroller, with more processing power and more memory 
 
-Working with Arduino 
-Arduino software:
-uses c++ where the code is compiled directly into machine language            → faster, hardware specific 
-IDE Definition:
-An IDE stands for Integrated Development Environment. It is a software application that combines all the essential tools a programmer needs to write,build, test and debug code into a single graphical interface
-pinMode(pin, mode) → pin is an integer - smallest one 
-has two modes: input/ output (UPPERCASE) 
-digitalWrite(pin, value) → expects two parameters (HIGH or LOW - 1 or 0)
-LED → Light Emitting Diode → no polarity → long leg, uncurved side = Anode +; short leg, curved side = Kathode -
-Wires: Jumper Wires
-types: M/M, M/F, F/F 
-good habit: red wire for +, black wire for - 
+What I have learned: 
+- Ihave öearned what Arduino is and how it works, by definition: an open-source electronic prototyping platform based on easy-to-use hardware and software 
+- the Arduino software uses c++ where the code is compiled directly into machine language  → faster, hardware specific 
+- we took a first look at the arduino software and learned how to upload code 
+- the different core functions of Arduino: 
+        - void setup() --> commands will be executed one time 
+        - void loop() runs continuously 
+        - pinMode() always two parameters, tells us first which pin we are working with and decides if we want to turn it on or off with INPUT/OUTOUT 
+        - digitalWrite() sends a signal to the chosen pin, and lets us decide if we want to turn it on or off by using HIGH - 5V / LOW - 0V 
+        - delay() lets us delay the blinking of the LED 
+- learned how the breadboard works: 
+        - vertical holes are connected --> not connected through the middle 
+        - columns on top and bottom both vertically connected --> top and bottom + and - is all connected horizontally - whole row is negative 
+- we took a look at the different resistors who have different values --> can be read from the middle of the resistor - 4 to 5 colors 
+- we also learned that LEDs have a long leg --> positive voltage + and a short leg --> negative voltage - 
+- in the kit there are also different types of wires: 
+         - Wires: Jumper Wires
+         - types: M/M, M/F, F/F 
+         - good habit: red wire for +, black wire for - 
 
-
+What I still struggle with: 
+- working with the breadboard still needs careful double checking so I don't accidentally miss any pin by one row or misplace any component
+- understanding error messages and trying to fix either the code or the circuit 
+- remembering that every statement needs to and with a semicolon ; --> getting used to the new coding rules 
 Week 2
 20.10.2026
 
