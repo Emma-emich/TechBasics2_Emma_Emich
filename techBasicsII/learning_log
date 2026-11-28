@@ -61,7 +61,6 @@ Why we need Ohm’s Law
         - 0V - 0 --> light is off 
         - 5V - 255 --> light shines bright 
         - brighness between 0-255 , e.g. 125 - half brightness 
-PWN --> pulse width modulation 
 RGB LED: four legs with either longest leg common Anode or common Kathode 
 --> when connecting both and using analogWrite() with values from 0-255 we can mix colors 
 
