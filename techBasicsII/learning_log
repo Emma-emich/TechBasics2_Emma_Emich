@@ -67,4 +67,31 @@ RGB LED: four legs with either longest leg common Anode or common Kathode
 What I still struggle with: 
 - reading the resistor color bands because it's hard to distinguish between similar color bands like red or brown on the tiny resistor band so it still takes a while 
 
+Week 3
+27.10.26
 
+What I have learned: 
+- PWN --> pluse width modulation - is a digital method of controlling analog power by rapidly switching a signla on and off 
+- we took a look at an oscilloscope which shows the voltage and displays it graphically with lines at the top and bottom - its lenght depending on the brightness by switching between 0V and 5V on the display 
+--> the pwn pin simulates analog voltage by averagig on/off pulses 
+- we also learned the difference between analog and digital signals 
+        - analog signals --> continuous and vary smoothly over time 
+        - digital signals --> discrete and usually represented by binary states 0 and 1 
+- PWN pins are marked with a curvy - sign --> will work with pin 3,5,6,9,10,11 
+- digitalWrite()/ digitalRead() --> they operate using HIGH 5V and LOW 0V --> they work on both digital and analog pins
+- Serial Baud Rates: the number of signal changes per second in a serial communication channel --> baud rate in the code serial.begin(9600); must match the baud rate selected by the serial monitor 
+- analogRead() --> gives values between 0 and 1023 - 0 = 0V and 1023 maximum voltage possible 5V --> only on analog pins 
+- We learned about the Potentiometer: 
+        - important component in a circuit --> a resistor that can change resistance - turn knob to get the resistance you want --> easy to break 
+        - has three legs and two resistors in there R1, R2 - Rt = total 
+        - Rt = R1 + R2 --> Total doesn't change 
+        - knob all the way to the left --> R2 = 0 , R1 = Rt
+        - knob all the way to the right --> R1 = 0 , R2 = Rt 
+        - turn potentiometer to the middle - R1 and R2 are the same added togehter Rt 
+        - if you turn the knob R1 and R2 change but the total always remains the same 
+- Potentiometer can be plugged over the center trench of the breadboard --> two legs on one side and the third leg on the other side 
+- Photoresistor - light dependent resistor, a light sensitive variable resistor whosw resistance decreases as the intensity of light hitting the surface increases 
+- we used the photoresistor to see the light changes in the LED 
+
+What I still struggle with: 
+- 
