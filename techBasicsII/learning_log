@@ -146,5 +146,23 @@ Week 6
 17.11.26
 
 What I have learned: 
+- Stepper Motors: very precise control of position, large torque at low speed, trickier to use, power from external source --> moves in presice, discrete angular motions - steps 
+        - advantage: precise positioning, moves 360 degrees
+        - uses a different library cheapStepper 
+- RPM (Revolutions Per Minute) : determines how fast the stepper rotates and lets us calculate the exact time needed for a movement 
+- Blocking functions: moveDegree(), move(), moveTo() --> the Arduino pasuses and focuses entirely on stepping the motor, while the motor is moving the microcontroller cannot check buttons, sensors or serial data 
+- Non-Blocking functions: newMoveDegrees(), newMove(), newMoveTo(), run() --> the motor steps run in the bachground during each loop(), allowing the Arduino to simultaneously read sensors or update LEDs 
+- Touch sensor: VCC to 5V, GND to GND, SIG to digital pin
+- steppers do not know their physical starting position when powered on
+
+What I still struggle with: 
+- forgetting that the motor doesn't remeber its starting point after unplugging the power - lose their position memory
+- double checking the jumper connections -- really making sure that the driver wires are connected to the right pins and are not out of order 
+
+
+Week 7
+24.11.26
+
+What I have learned: 
 
 
