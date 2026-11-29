@@ -164,5 +164,21 @@ Week 7
 24.11.26
 
 What I have learned: 
+- Servo motors --> angle from 0-180 defrees, high torque at low speed + internal positional feedback
+- Stepper motors --> discrete steps, high precision+ holds position firmly+ complex driver
+- DC motors --> continuous high speed spin, high RPM + simple power connection + no built in feedback --> used in fans, toy cars, weehls and pumps 
+- connecting the motor directly to an Arduino pin will permanently destroy the microcontroller chip so we need to put a diode between the + and - of a DC motor to protect the control electronics from voltage spikes 
+        - transistor - a semiconductor device used to swithc or amplify electrical signals or power 
+                - NPN Transistor: functions as a this electrical switch 
+                - Base (B): collects the majority of the charge carriers that are emitted from the mitter 
+                - Collector (C): conects to the negative terminal of the motor load --> control terminal 
+                - Emitter (E): connects directly to Ground --> emits the charge carriers into the bae 
+- DC motors controllers: a single transistor can only turn a DC motor on and off in one direction, to reverse rotation direction an H-Bridge motor driver is required --> popular ones L293D, L298N... --> need to drive them with a stable power supply
+- Transistor --> current controlled, very fast, low power DC loads
+- MOSFET --> voltage controlled, fast, High power DC loads - large motors, LED strips 
+- Relay --> isolates the control circuit from the load for safety 
+        - electromechanical, slow, physical mechanical isolation for high voltage AC 
+
+What I still struggle with: 
 
 
