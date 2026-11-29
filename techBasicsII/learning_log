@@ -125,4 +125,26 @@ Week 5
 10.11.26 
 
 What I have learned:
+- three different types of motors: servo motor, stepper motor, dc motor
+- dc motors rotate really fast but not so strong and spin continuously 
+- servo motors translate motion and contain an internal motor 
+- positional servos are the most common type - they move from 0-180 degrees and are very easy to use
+        - red wire for power --> wire goes into 5V in Arduino 
+        - black/brown wire --> connect to ground 
+        - orange wire is for control --> connect to pin on Arduino 
+- Servo motors have different commands and use a different library --> controlled via the built in library <Servo.h> 
+- Joystick: contains and x-axis, y-axis and a pushbutton
+        - when the stick is untouched in its center position both x and y channels output half of the voltage 
+        - tilting the stick in one direction drives the value down toward 0, while pushing it in the opposite direction increases the value toward 1023 
+        - pressing the push button down vertically on the stick closes an internal contact 
+
+What I still struggle with: 
+- not using 0 degrees or 180 degrees in code because it might push the servo rotator past its physical movement limit, causing the motor to hum or overheat 
+
+
+Week 6
+17.11.26
+
+What I have learned: 
+
 
